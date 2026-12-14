@@ -1,5 +1,18 @@
 # Exercícios resolvidos
 
+## 2026-11-11 a 2026-11-28 — Cálculo C: tarefas sobre funções de várias variáveis
+
+A atividade foi apresentada no chat e não há material_id ou enunciados originais completos registrados no repositório. As respostas foram elaboradas com explicação e ajuda, sem evidência de tentativa independente.
+
+1. **Tarefa 0 — Limites:** discutidas a definição formal e a análise por caminhos. Como exemplos didáticos, \(x^2y/(x^2+y^2)\to0\) foi tratado por confronto; \(x^2/(x^2+y^2)\) foi identificado como sem limite porque os eixos \(x\) e \(y\) levam a valores distintos.
+2. **Tarefa 1 — Derivadas parciais de primeira ordem:** definição, manutenção das demais variáveis constantes e exemplos guiados.
+3. **Tarefa 2 — Derivadas de ordem superior e mistas:** propriedades da derivação parcial, incluindo soma, constante e produto, explicadas com exemplos.
+4. **Tarefa 3 — Plano tangente e aproximação linear:** conceito explicado e definição do plano tangente simplificada a pedido do estudante.
+5. **Tarefa 4 — Operadores:** respostas sobre gradiente, divergente, rotacional e laplaciano.
+
+**Classificação:** respostas trabalhadas com assistência; não contam como comprovação de domínio independente.
+
+
 ## 2026-09-09 — Cálculo C, C3: funções vetoriais, velocidade e aceleração
 
 Fonte: `Tarefa 2_260908_235930.pdf`, arquivo externo apresentado pelo estudante; material, capítulo/seção e numeração original não informados, portanto não há `material_id` catalogado.

@@ -26,3 +26,13 @@ Resolver:
 \]
 
 A resposta deve explicar por que a substituição direta inicialmente produz uma forma indeterminada e qual transformação permite calcular o limite.
+
+## Cálculo C — retomada independente das tarefas multivariáveis (28/11/2026)
+
+As respostas foram preparadas com ajuda; refazer sem consulta para verificar domínio. Os enunciados originais completos não foram recuperados nesta entrada.
+
+- **Tarefa 0 — Limites:** justificar independentemente um limite por confronto e um caso de inexistência comparando caminhos; depois resolver um exemplo novo.
+- **Tarefas 1–2 — Derivadas parciais:** calcular derivadas de primeira ordem, de ordem superior e mistas, explicando quais variáveis ficam constantes.
+- **Tarefa 3 — Plano tangente e aproximação linear:** explicar a interpretação geométrica e resolver um exemplo novo.
+- **Tarefa 4 — Operadores:** praticar gradiente e laplaciano para função escalar, e divergente e rotacional para campo vetorial.
+

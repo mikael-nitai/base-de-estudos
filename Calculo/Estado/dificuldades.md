@@ -1,5 +1,12 @@
 # Dificuldades
 
+## Cálculo C — funções de várias variáveis, após novembro de 2026
+
+- **Limites multivariáveis:** foram explicados definição formal, confronto e comparação de caminhos; os exemplos foram guiados. Ainda não há tentativa independente registrada neste chat para verificar se o estudante consegue provar a existência ou a inexistência de um limite.
+- **Plano tangente:** o estudante pediu uma definição mais simples; a explicação foi reformulada, mas não houve questão posterior para confirmar a compreensão.
+- **Derivadas parciais e operadores vetoriais:** os procedimentos foram explicados e respostas concisas foram preparadas. O chat não registra erro técnico independente que permita diagnosticar uma dificuldade específica; falta verificar aplicação sem ajuda.
+
+
 ## Cálculo C — pontos de atenção após 09/09/2026
 
 - A derivação componente a componente de uma função vetorial foi aplicada corretamente para obter velocidade e aceleração.

@@ -1,5 +1,14 @@
 # Progresso
 
+## Estado atual — 28/11/2026
+
+### Cálculo C
+
+No chat “Ensinar limites multivariáveis” foram trabalhados, com explicação guiada, limites e continuidade em várias variáveis, derivadas parciais de primeira e de ordens superiores, derivadas mistas, plano tangente e aproximação linear, gradiente, divergente, rotacional e laplaciano. As respostas das tarefas 0–4 foram preparadas em formato conciso para a atividade. Não há evidência de que o estudante tenha resolvido as tarefas independentemente; portanto, esses tópicos permanecem sem validação de domínio.
+
+**Próximo passo:** refazer as tarefas 0–4 sem consultar as respostas, começando por uma prova de limite multivariável. Depois, verificar os cálculos de derivadas parciais, a interpretação do plano tangente e o uso dos operadores vetoriais.
+
+
 ## Estado atual — 23/09/2026
 
 ### Cálculo C
