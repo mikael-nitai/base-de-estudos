@@ -10,6 +10,11 @@
 - Foi generalizada a superposição para uma EDO não linear contendo (y')^2. Aplicar superposição apenas a equações lineares homogêneas.
 - Na questão de existência e unicidade, distinguir “as hipóteses do teorema não valem” de “não existe solução” ou “a solução não é única”; essas conclusões exigem análise adicional.
 
+
+- Na preparação para a repositiva, apareceram erros de sinal e manipulação algébrica ao isolar \(dy/dx\) na homogênea \((x-2y)dx+x\,dy=0\); após a correção, foi usada a substituição \(y=vx\).
+- O diagnóstico geral apontou erros pontuais com frações e integrações e esquecimento de etapas ou fórmulas quando o procedimento não estava fresco.
+- Bernoulli ficou parcialmente trabalhada. Variação dos parâmetros não teve resolução independente registrada; Laplace foi revisada, mas sem um teste independente completo recuperado.
+
 ## Próximo foco
 
-Consolidar integração e manipulação dos diferenciais enquanto inicia equações exatas. Depois praticar a escolha do método e o uso de fatores integrantes, verificando domínio e soluções eventualmente perdidas ao dividir por uma expressão.
+Após registrar o resultado da repositiva, priorizar os erros observados. Enquanto isso, praticar sem ajuda Bernoulli, variação dos parâmetros e um PVI por Laplace; revisar sinais, frações, integrações e a escrita dos passos.

@@ -2,17 +2,18 @@
 
 ## Estado atual
 
-Primeira sessão registrada em ED2 — métodos para EDOs de primeira ordem. Foram retomadas separação de variáveis, problema de valor inicial e existência/unicidade. O estudante tentou os itens 8(a–c) da Lista 1 e o item 1(a) da Lista 2; ainda não há evidência suficiente para declarar domínio independente de nenhum método.
+Entre 07 e 10/12/2026 houve preparação intensiva para a repositiva, cobrindo as três unidades: EDOs de primeira ordem, equações lineares de segunda ordem e transformadas de Laplace. O estudante informou aproximadamente 19h30 de estudo nesses quatro dias. Houve bom desempenho em alguns itens trabalhados (homogêneas 2,9/3,0; exatas 3,5/3,5; redução de ordem 3,5/3,5; coeficientes indeterminados 3,2/3,5), mas isso não demonstra domínio independente dos módulos. O estudante também relatou cansaço, revisão incompleta e insegurança. O resultado da repositiva não foi recuperado.
 
 ## Último tópico trabalhado
 
-Equações exatas: identificação de M e N, teste M_y = N_x, construção de uma função potencial e solução implícita F(x,y) = C. No item 1(a) da Lista 2, a tentativa foi correta, com uma consulta pontual sobre o passo após verificar a exatidão.
+Em 10/12, revisão de equações exatas, redução de ordem e transformadas de Laplace; no mesmo período, foram estudados coeficientes indeterminados e variação dos parâmetros. Para variação dos parâmetros não há tentativa independente registrada.
 
 ## Próximo passo
 
-Refazer o item 1(a) sem consulta e resolver o item 1(b) da Lista 2, explicando o teste de exatidão e a obtenção da função potencial. Em seguida, avançar para fator integrante e equações lineares de primeira ordem.
+Registrar o resultado da repositiva e usar os erros da prova para escolher a revisão seguinte. Se continuar antes disso, praticar sem ajuda Bernoulli, variação dos parâmetros e um PVI completo por Laplace, conferindo cada etapa.
 
 ## Revisões necessárias
 
-- Refazer os itens 8(a–c) da Lista 1 sem ajuda, especialmente separação dos diferenciais, integração e conferência por derivação.
-- Praticar os tópicos ainda não trabalhados nas folhas: equações exatas, fator integrante, equações lineares, Bernoulli e substituição para EDOs homogêneas.
+- Consolidar sinais, frações e integrações pontuais; escrever o algoritmo antes de iniciar cada método para não omitir etapas.
+- Fazer tentativa independente de Bernoulli, variação dos parâmetros e Laplace.
+- Não declarar as três unidades dominadas apenas pelos resultados dos itens guiados ou avaliados no chat.
